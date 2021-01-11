@@ -5,7 +5,7 @@
 cd /lab2/nodejs
 ```
 
-* edit file docker-workshop/lab2/nodejs/docker-compose.yaml
+* edit file `docker-workshop/lab2/nodejs/docker-compose.yaml`
 
 ```yaml
 version: "3.6"
