@@ -10,3 +10,13 @@ Docker version 19.03.12, build 48a66213fe   # newer is fine
 $ docker-compose -v
 docker-compose version 1.26.2, build eefe0d31   # newer is fine
 ```
+
+<br/><br/>
+
+# Docker Workshop Repo
+git clone this repo
+```bash
+git clone https://github.com/timowang1991/docker-workshop.git
+```
+
+and you can begin the workshop
