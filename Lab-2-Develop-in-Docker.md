@@ -41,7 +41,7 @@ docker-compose up
 * change directory
 
 ```bash
-cd /lab2/nodejs
+cd /lab2/java
 ```
 
 * edit file `docker-workshop/lab2/nodejs/docker-compose.yaml`
