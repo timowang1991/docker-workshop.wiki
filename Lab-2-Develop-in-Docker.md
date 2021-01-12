@@ -44,7 +44,7 @@ docker-compose up
 cd /lab2/java
 ```
 
-* edit file `docker-workshop/lab2/nodejs/docker-compose.yaml`
+* edit file `docker-workshop/lab2/java/docker-compose.yaml`
 
 ```yaml
 version: "3.6"
