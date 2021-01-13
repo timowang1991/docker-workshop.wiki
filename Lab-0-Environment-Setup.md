@@ -11,6 +11,15 @@ $ docker-compose -v
 docker-compose version 1.26.2, build eefe0d31   # newer is fine
 ```
 
+* pull the docker images
+```
+# pick one (or both) to work on
+
+$ docker pull node:14.15-alpine
+
+$ docker pull openjdk:15-jdk-alpine
+```
+
 <br/><br/>
 
 # Docker Workshop Repo
