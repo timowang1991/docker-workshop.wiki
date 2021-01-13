@@ -58,6 +58,8 @@ RUN cd /src && \
 
 RUN rm -rf /src
 
+EXPOSE 8080
+
 CMD java -jar /app.jar
 ```
 
