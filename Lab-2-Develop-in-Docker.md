@@ -36,6 +36,39 @@ docker compose up
 
 <br /><br />
 
+## Python
+
+* edit file `docker-workshop/lab2/python/docker-compose.yaml`
+```
+version: '3'
+
+services:
+  hello-world:
+    image: python:3.9.14-alpine
+    ports:
+      - 8000:8000
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command:
+      - sh
+      - -c
+      - |
+        pip install pipenv
+        pipenv install --system
+        uvicorn --host 0.0.0.0 --reload main:app
+```
+
+* run
+
+```bash
+docker compose up
+```
+
+* verify by opening browser http://localhost:8000
+
+<br/><br/>
+
 ## Java
 
 * change directory
