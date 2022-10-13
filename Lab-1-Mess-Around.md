@@ -1,3 +1,5 @@
+# Basics
+
 ## Docker command
 * check out what commands are supported
 ```shell
@@ -32,6 +34,14 @@ REPOSITORY    TAG             IMAGE ID       CREATED        SIZE
 python        3.9.14-alpine   382d8763573a   5 days ago     46.7MB
 node          18-alpine       e727d97dd056   6 days ago     164MB
 hello-world   latest          46331d942d63   6 months ago   9.14kB
+```
+
+* remove docker image
+```shell
+docker image rm node:18-alpine
+
+# or
+docker rmi node:18-alpine
 ```
 
 <br/><br/>
@@ -85,4 +95,17 @@ $ docker start -ia eager_borg
 hello python
 ```
 
-<br/><br/>
+* remove exited containers
+```shell
+docker container rm clever_almeida
+
+# or
+docker rm clever_almeida
+
+# or remove all
+docker container prune
+```
+
+<br/><br/><br/><br/>
+
+# Advanced
