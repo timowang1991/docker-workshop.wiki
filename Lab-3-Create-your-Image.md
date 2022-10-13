@@ -8,7 +8,7 @@ cd /lab3/nodejs
 * edit file `docker-workshop/lab3/nodejs/Dockerfile`
 
 ```dockerfile
-FROM node:14.15-alpine
+FROM node:18-alpine
 
 WORKDIR /app
 
@@ -35,6 +35,44 @@ docker run -p 3000:3000 hello-world-nodejs:latest
 ```
 
 * verify by opening browser http://localhost:3000
+
+<br /><br />
+
+## Python
+
+* change directory
+```bash
+cd /lab3/python
+```
+
+* edit file `docker-workshop/lab3/python/Dockerfile`
+
+```dockerfile
+FROM python:3.9.14-alpine
+
+WORKDIR /app
+
+RUN pip install pipenv
+
+COPY . .
+
+RUN pipenv install --system --deploy --ignore-pipfile
+
+CMD uvicorn --host 0.0.0.0 main:app
+```
+
+* build
+```bash
+docker build . -t hello-world-python:latest
+```
+
+* run
+
+```bash
+docker run -p 8000:8000 hello-world-python:latest
+```
+
+* verify by opening browser http://localhost:8000
 
 <br /><br />
 
