@@ -125,3 +125,20 @@ docker kill clever_almeida
 <br/><br/><br/><br/>
 
 # Advanced
+
+## Interact with docker container
+
+* `run` a container from image
+```shell
+docker run -it node:18-alpine sh
+docker run -it python:3.9.14-alpine sh
+```
+
+* `exec` a running container
+```shell
+docker run -it node:18-alpine sleep infinity
+docker run -it python:3.9.14-alpine sleep infinity
+
+docker ps # get the container name
+docker exec -it <container_name> sh
+```
