@@ -106,6 +106,22 @@ docker rm clever_almeida
 docker container prune
 ```
 
+* stop running containers
+```shell
+docker container stop clever_almeida
+
+# or
+docker stop clever_almeida
+```
+
+* kill running containers
+```shell
+docker container kill clever_almeida
+
+# or
+docker kill clever_almeida
+```
+
 <br/><br/><br/><br/>
 
 # Advanced
