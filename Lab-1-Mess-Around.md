@@ -142,3 +142,9 @@ docker run -it python:3.9.14-alpine sleep infinity
 docker ps # get the container name
 docker exec -it <container_name> sh
 ```
+
+## Remove container after exit
+* use `--rm` option
+```shell
+docker run -it --rm node:18-alpine echo hi
+```
