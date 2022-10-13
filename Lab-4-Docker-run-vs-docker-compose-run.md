@@ -28,7 +28,7 @@ docker compose up
 ```
 
 * what went wrong?
-  * docker compose up does not create any interactive terminal
+  * `docker compose up` does not create any interactive terminal
 
 * try
 ```shell
