@@ -18,6 +18,8 @@ Commands:
   stop        Stop one or more running containers
 ```
 
+<br/><br/>
+
 ## Image
 * check out what images you have in your mac
 ```shell
@@ -32,15 +34,55 @@ node          18-alpine       e727d97dd056   6 days ago     164MB
 hello-world   latest          46331d942d63   6 months ago   9.14kB
 ```
 
+<br/><br/>
+
 ## Run
+* create a container
+
 ```shell
 # creates a container but has nothing to execute inside the container
 docker run node:18-alpine
 docker run python:3.9.14-alpine
 ```
 
+* create a container with purpose
 ```shell
 # creates a container and executes something
 docker run node:18-alpine node -e "console.log('hello node')"
 docker run python:3.9.14-alpine python -c "print('hello python')"
 ```
+
+<br/><br/>
+
+## Container
+
+* lists container
+```shell
+# returns nothing because there is no running containers
+docker container ls
+
+# or
+docker ps
+```
+
+* lists running and exited containers
+```shell
+$ docker container ls -a
+
+CONTAINER ID   IMAGE                  COMMAND                  CREATED          STATUS                      PORTS     NAMES
+66d0b44b69db   python:3.9.14-alpine   "python -c 'print('h…"   5 minutes ago    Exited (0) 5 minutes ago              eager_borg
+b8d9b4eed938   python:3.9.14-alpine   "python3"                27 minutes ago   Exited (0) 27 minutes ago             bold_rhodes
+206a32541ae4   node:18-alpine         "docker-entrypoint.s…"   32 minutes ago   Exited (0) 32 minutes ago             wonderful_wescoff
+66a7bd08193c   node:18-alpine         "docker-entrypoint.s…"   35 minutes ago   Exited (0) 35 minutes ago             clever_almeida
+```
+
+* restart the exited containers
+```shell
+$ docker start -ia wonderful_wescoff
+hello node
+
+$ docker start -ia eager_borg
+hello python
+```
+
+<br/><br/>
